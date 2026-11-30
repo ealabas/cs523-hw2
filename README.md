@@ -6,14 +6,14 @@
     - [+] apply Gaussian blur
     - [+] apply Canny edge detection
 
-- [ ] implement hough_circles_acc
-    - [ ] define radius range
-    - [ ] create 3D accumulator
-    - [ ] implement circle voting
+- [+] implement hough_circles_acc
+    - [+] define radius range
+    - [+] create 3D accumulator
+    - [+] implement circle voting
 
 - [ ] implement hough_circles_peaks
     - [ ] apply accumulator threshold
-    - [ ] implement Non-Maximum Suppression
+    - [ ] implement Non-Maximum suppression
     - [ ] handle concentric circles
     - [ ] handle overlapping circles
     - [ ] select strongest peaks
