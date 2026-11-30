@@ -1,10 +1,10 @@
 ## problem 1
 
-- [ ] image preprocessing
-    - [ ] Load input image
-    - [ ] convert to grayscale
-    - [ ] apply Gaussian blur
-    - [ ] apply Canny edge detection
+- [+] image preprocessing
+    - [+] Load input image
+    - [+] convert to grayscale
+    - [+] apply Gaussian blur
+    - [+] apply Canny edge detection
 
 - [ ] implement hough_circles_acc
     - [ ] define radius range
