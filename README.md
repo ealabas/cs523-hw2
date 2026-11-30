@@ -32,9 +32,9 @@
     - [+] dartboard.png
     - [+] additional images
 
-- [ ] compare with OpenCV HoughCircles
-    - [ ] detection quality
-    - [ ] execution time
+- [+] compare with OpenCV HoughCircles
+    - [+] detection quality
+    - [+] execution time
 
 ## problem 2
 
