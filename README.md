@@ -11,22 +11,22 @@
     - [+] create 3D accumulator
     - [+] implement circle voting
 
-- [ ] implement hough_circles_peaks
-    - [ ] apply accumulator threshold
-    - [ ] implement Non-Maximum suppression
-    - [ ] handle concentric circles
-    - [ ] handle overlapping circles
-    - [ ] select strongest peaks
+- [+] implement hough_circles_peaks
+    - [+] apply accumulator threshold
+    - [+] implement Non-Maximum suppression
+    - [+] handle concentric circles
+    - [+] handle overlapping circles
+    - [+] select strongest peaks
 
-- [ ] implement draw_circles
+- [+] implement draw_circles
 
-- [ ] accumulator visualization
-    - [ ] generate 2D accumulator heatmap
-    - [ ] visualize circle center peaks
+- [+] accumulator visualization
+    - [+] generate 2D accumulator heatmap
+    - [+] visualize circle center peaks
 
 - [ ] test input images
-    - [ ] coins.jpg
-    - [ ] shapes_synthetic.png
+    - [+] coins.jpg
+    - [+] shapes_synthetic.png
     - [ ] billiard_balls.png
     - [ ] coins_cluttered.jpg
     - [ ] dartboard.png
