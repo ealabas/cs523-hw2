@@ -24,13 +24,13 @@
     - [+] generate 2D accumulator heatmap
     - [+] visualize circle center peaks
 
-- [ ] test input images
+- [+] test input images
     - [+] coins.jpg
     - [+] shapes_synthetic.png
     - [+] billiard_balls.png
     - [+] coins_cluttered.jpg
     - [+] dartboard.png
-    - [ ] additional images
+    - [+] additional images
 
 - [ ] compare with OpenCV HoughCircles
     - [ ] detection quality
