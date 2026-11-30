@@ -27,7 +27,7 @@
 - [ ] test input images
     - [+] coins.jpg
     - [+] shapes_synthetic.png
-    - [ ] billiard_balls.png
+    - [+] billiard_balls.png
     - [ ] coins_cluttered.jpg
     - [ ] dartboard.png
     - [ ] additional images
