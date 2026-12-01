@@ -38,40 +38,40 @@
 
 ## problem 2
 
-- [ ] capture webcam frames
-- [ ] apply circular Hough transform
-- [ ] draw detected circles
-- [ ] calculate and display FPS
+- [+] capture webcam frames
+- [+] apply circular Hough transform
+- [+] draw detected circles
+- [+] calculate and display FPS
 
-- [ ] optimize performance
-    - [ ] frame downscaling
-    - [ ] restrict radius range
-    - [ ] NumPy vectorization
+- [+] optimize performance
+    - [+] frame downscaling
+    - [+] restrict radius range
+    - [+] NumPy vectorization
 
-- [ ] process prerecorded video
-    - [ ] read video file
-    - [ ] save annotated video
-    - [ ] save representative frames
+- [+] process prerecorded video
+    - [+] read video file
+    - [+] save annotated video
+    - [+] save representative frames
 
 ## problem 3
 
-- [ ] coin value estimation
-    - [ ] detect all eight coins
-    - [ ] extract circle radii
-    - [ ] classify coin denominations
-    - [ ] label detected coins
-    - [ ] calculate total value
+- [+] coin value estimation
+    - [+] detect all eight coins
+    - [+] extract circle radii
+    - [+] classify coin denominations
+    - [+] label detected coins
+    - [+] calculate total value
 
-- [ ] gradient-guided Hough transform
-    - [ ] compute Sobel gradients
-    - [ ] calculate gradient orientations
-    - [ ] implement directional voting
-    - [ ] detect and visualize circles
+- [+] gradient-guided Hough transform
+    - [+] compute Sobel gradients
+    - [+] calculate gradient orientations
+    - [+] implement directional voting
+    - [+] detect and visualize circles
 
-- [ ] compare standard and gradient-guided Hough
-    - [ ] detection accuracy
-    - [ ] execution time (ms/frame)
-    - [ ] video FPS
+- [+] compare standard and gradient-guided Hough
+    - [+] detection accuracy
+    - [+] execution time (ms/frame)
+    - [+] video FPS
 
 ## report
 
