@@ -75,6 +75,9 @@
 
 ## report
 
-- [ ] methods
-- [ ] prepare figures
-- [ ] discuss results
+- [+] methods
+- [+] prepare figures
+- [+] discuss results
+
+## submision
+- [+]
